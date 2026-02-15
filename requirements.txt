@@ -1,0 +1,19 @@
+# 多内容类型爬虫应用程序 - 依赖包列表
+
+# GUI框架
+PyQt6>=6.4.0
+
+# 网络请求
+requests>=2.28.0
+urllib3>=1.26.0
+
+# HTML解析
+beautifulsoup4>=4.11.0
+lxml>=4.9.0
+
+# 异步支持
+aiohttp>=3.8.0
+asyncio
+
+# 工具库
+validators>=0.20.0
